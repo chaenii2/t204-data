@@ -1,19 +1,19 @@
-# feed 생성 2026-12-01 20:24 KST
+# feed 생성 2026-12-01 20:40 KST
 
 - 날씨: 최저 7.0 / 최고 13.0, 맑음, 강수 0%, 지금 하늘 clear (발표 12-01 02시)
 - 미세먼지: 보통 / 초미세먼지: 좋음 (강남구 측정소 2026-12-01 20:00)
-- 지금 기온: 9.6°, 습도 29%, 바람 1.2m/s (19:00 관측)
+- 지금 기온: 9.1°, 습도 30%, 바람 1.4m/s (20:00 관측)
 - 지금 하늘: clear / 맑음 (20:00 초단기예보(19:30 발표))
 - 공모주 후보: 데스틴파워(12.11~12.14), 이노보테라퓨틱스(12.07~12.08), 우리투자제1호기업인수목적(12.02~12.03), 엔키화이트햇(12.01~12.02), 신영해피투모로우제12호기업인수목적(11.24~11.25), 씨아이에스케미칼(01.21~01.22), 에이엔에이치스트럭쳐(11.27~11.30), 마더스제약(12.08~12.09), 범한메카텍(12.17~12.18), 이나인페이(12.16~12.17)
 - 환율: 12-01 매매기준율 USD 1333.7, JPY 835.39, EUR 1451.87, CNY 199.92
-- ⚠️ 도시데이터 강남역 실패: TimeoutError: timed out
-- ⚠️ 도시데이터 역삼역 실패: TimeoutError: timed out
-- ⚠️ 도시데이터 선릉역 실패: TimeoutError: timed out
-- ⚠️ 도시데이터 강남 MICE 관광특구 실패: TimeoutError: timed out
+- ⚠️ 도시데이터 강남역 실패: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+- ⚠️ 도시데이터 역삼역 실패: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+- ⚠️ 도시데이터 선릉역 실패: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+- ⚠️ 도시데이터 강남 MICE 관광특구 실패: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 - ⚠️ traffic 실패: RuntimeError: 테헤란로 구간 데이터 없음
 - 증시: [('KOSPI', 5221.17, 305.49), ('KOSDAQ', 736.55, 27.56)] (11.30 종가 · 한국거래소)
 - 미국 증시: [('NASDAQ', 24479.21, 1.45, '2026-11-30'), ('SPX', 7344.73, 0.65, '2026-11-30')]
 - 금리: 한국은행 기준금리 3.25% (D 20261129)
-- ⚠️ 로켓펀치 응답 403: {"code":"A0003","message":"채용공고 조회 API 사용 승인이 필요합니다.","timestamp":"2026-12-01T11:26:54.948698228","details":null}
-- ⚠️ 로켓펀치 응답 403: {"code":"A0003","message":"채용공고 조회 API 사용 승인이 필요합니다.","timestamp":"2026-12-01T11:26:55.438700374","details":null}
+- ⚠️ 로켓펀치 응답 403: {"code":"A0003","message":"채용공고 조회 API 사용 승인이 필요합니다.","timestamp":"2026-12-01T11:41:23.733102498","details":null}
+- ⚠️ 로켓펀치 응답 403: {"code":"A0003","message":"채용공고 조회 API 사용 승인이 필요합니다.","timestamp":"2026-12-01T11:41:24.211380736","details":null}
 - ⚠️ jobs 실패: HTTPError: HTTP Error 403: Forbidden
