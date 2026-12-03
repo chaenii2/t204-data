@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-03 11:38",
+ "generated_at": "2026-12-03 11:53",
  "location": "테헤란로 204 · 역삼",
  "weather": {
   "sky": "rain",
-  "now_sky": "cloudy",
+  "now_sky": "rain",
   "text": "비",
   "min": 11,
   "max": 14,
@@ -50,14 +50,14 @@
   "pm": "보통",
   "pm25": "보통",
   "now": {
-   "t": 10,
-   "at": "10:00",
-   "pty": "0",
-   "reh": 87,
-   "wsd": 2.8
+   "t": 9,
+   "at": "11:00",
+   "pty": "1",
+   "reh": 89,
+   "wsd": 0.9
   },
-  "now_text": "흐림",
-  "now_basis": "11:00 초단기예보(10:30 발표)"
+  "now_text": "비",
+  "now_basis": "11:00 관측"
  },
  "fx": {
   "basis": "12.03 매매기준율 · 한국수출입은행",
@@ -253,13 +253,13 @@
   "us": "FRED, Federal Reserve Bank of St. Louis (NASDAQCOM, SP500)"
  },
  "traffic": {
-  "basis": "11:35 기준 · 서울시 도시데이터",
+  "basis": "11:50 기준 · 서울시 도시데이터",
   "status": "서행",
   "kmh": 18,
   "segments": [
    {
     "name": "강남역 부근",
-    "kmh": 17
+    "kmh": 18
    },
    {
     "name": "역삼역 부근",
@@ -267,17 +267,17 @@
    },
    {
     "name": "선릉역 부근",
-    "kmh": 22
+    "kmh": 20
    },
    {
     "name": "삼성역 부근",
-    "kmh": 12
+    "kmh": 16
    }
   ],
   "roads": [
    {
     "name": "강남대로",
-    "kmh": 15
+    "kmh": 17
    },
    {
     "name": "선릉로",
@@ -286,7 +286,7 @@
   ],
   "congest": "약간 붐빔",
   "congest_msg": "사람들이 몰려있을 가능성이 크고 붐빈다고 느낄 수 있어요",
-  "ts": "2026-12-03 11:38"
+  "ts": "2026-12-03 11:53"
  },
  "kr_hist": {
   "KOSPI": [
