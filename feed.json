@@ -253,21 +253,21 @@
   "us": "FRED, Federal Reserve Bank of St. Louis (NASDAQCOM, SP500)"
  },
  "traffic": {
-  "basis": "18:50 기준 · 서울시 도시데이터",
-  "status": "정체",
-  "kmh": 14,
+  "basis": "18:55 기준 · 서울시 도시데이터",
+  "status": "서행",
+  "kmh": 16,
   "segments": [
    {
     "name": "강남역 부근",
-    "kmh": 13
+    "kmh": 14
    },
    {
     "name": "역삼역 부근",
-    "kmh": 13
+    "kmh": 18
    },
    {
     "name": "선릉역 부근",
-    "kmh": 15
+    "kmh": 17
    },
    {
     "name": "삼성역 부근",
