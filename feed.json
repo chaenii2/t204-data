@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06 10:59",
+ "generated_at": "2026-12-06 11:14",
  "location": "테헤란로 204 · 역삼",
  "weather": {
   "sky": "rain",
@@ -253,13 +253,13 @@
   "us": "FRED, Federal Reserve Bank of St. Louis (NASDAQCOM, SP500)"
  },
  "traffic": {
-  "basis": "11:00 기준 · 서울시 도시데이터",
+  "basis": "11:15 기준 · 서울시 도시데이터",
   "status": "원활",
-  "kmh": 26,
+  "kmh": 25,
   "segments": [
    {
     "name": "강남역 부근",
-    "kmh": 29
+    "kmh": 25
    },
    {
     "name": "역삼역 부근",
@@ -271,13 +271,13 @@
    },
    {
     "name": "삼성역 부근",
-    "kmh": 15
+    "kmh": 14
    }
   ],
   "roads": [
    {
     "name": "강남대로",
-    "kmh": 21
+    "kmh": 18
    },
    {
     "name": "선릉로",
@@ -286,7 +286,7 @@
   ],
   "congest": "여유",
   "congest_msg": "사람이 몰려있을 가능성이 낮고 붐빔은 거의 느껴지지 않아요",
-  "ts": "2026-12-06 10:59"
+  "ts": "2026-12-06 11:14"
  },
  "kr_hist": {
   "KOSPI": [
@@ -539,9 +539,7 @@
    }
   ]
  },
- "stale": [
-  "fx"
- ],
+ "stale": [],
  "fx_hist": [
   {
    "d": "11.05",
