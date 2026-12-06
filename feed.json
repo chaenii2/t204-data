@@ -1,49 +1,49 @@
 {
- "generated_at": "2026-12-06 23:48",
+ "generated_at": "2026-12-07 00:03",
  "location": "테헤란로 204 · 역삼",
  "weather": {
   "sky": "rain",
   "now_sky": "partly",
   "text": "비",
-  "min": 10,
-  "max": 15,
+  "min": 11,
+  "max": 13,
   "pop": 60,
   "tip": "강수확률 60%, 우산을 꼭 챙기세요",
   "hourly": [
    {
     "h": "6시",
-    "t": 10,
-    "sky": "cloudy"
+    "t": 11,
+    "sky": "rain"
    },
    {
     "h": "9시",
     "t": 11,
-    "sky": "cloudy"
+    "sky": "rain"
    },
    {
     "h": "12시",
-    "t": 13,
-    "sky": "cloudy"
+    "t": 12,
+    "sky": "rain"
    },
    {
     "h": "15시",
-    "t": 15,
-    "sky": "cloudy"
+    "t": 12,
+    "sky": "rain"
    },
    {
     "h": "18시",
-    "t": 14,
-    "sky": "cloudy"
+    "t": 11,
+    "sky": "rain"
    },
    {
     "h": "21시",
-    "t": 13,
-    "sky": "cloudy"
+    "t": 10,
+    "sky": "rain"
    }
   ],
   "tomorrow": {
-   "min": 11,
-   "max": 13,
+   "min": 9,
+   "max": 11,
    "pop": 60,
    "sky": "rain"
   },
@@ -253,40 +253,40 @@
   "us": "FRED, Federal Reserve Bank of St. Louis (NASDAQCOM, SP500)"
  },
  "traffic": {
-  "basis": "23:45 기준 · 서울시 도시데이터",
+  "basis": "00:00 기준 · 서울시 도시데이터",
   "status": "원활",
-  "kmh": 31,
+  "kmh": 30,
   "segments": [
    {
     "name": "강남역 부근",
-    "kmh": 29
+    "kmh": 28
    },
    {
     "name": "역삼역 부근",
-    "kmh": 31
+    "kmh": 35
    },
    {
     "name": "선릉역 부근",
-    "kmh": 34
+    "kmh": 32
    },
    {
     "name": "삼성역 부근",
-    "kmh": 24
+    "kmh": 16
    }
   ],
   "roads": [
    {
     "name": "강남대로",
-    "kmh": 22
+    "kmh": 23
    },
    {
     "name": "선릉로",
-    "kmh": 26
+    "kmh": 25
    }
   ],
   "congest": "여유",
   "congest_msg": "사람이 몰려있을 가능성이 낮고 붐빔은 거의 느껴지지 않아요",
-  "ts": "2026-12-06 23:48"
+  "ts": "2026-12-07 00:03"
  },
  "kr_hist": {
   "KOSPI": [
@@ -471,13 +471,13 @@
   ]
  },
  "kr": {
-  "basis": "12.04 종가 · 한국거래소",
+  "basis": "12.03 종가 · 한국거래소",
   "items": [
    {
     "code": "KOSPI",
-    "v": 5241.55,
-    "d": -276.72,
-    "pct": -5.01,
+    "v": 5518.27,
+    "d": 169.41,
+    "pct": 3.17,
     "hist": [
      4708.54,
      5006.03,
@@ -493,9 +493,9 @@
    },
    {
     "code": "KOSDAQ",
-    "v": 711.39,
-    "d": -44.74,
-    "pct": -5.92,
+    "v": 756.13,
+    "d": 23.93,
+    "pct": 3.27,
     "hist": [
      635.45,
      665.88,
