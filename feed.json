@@ -1,34 +1,34 @@
 {
- "generated_at": "2026-12-09 23:54",
+ "generated_at": "2026-12-10 00:08",
  "location": "테헤란로 204 · 역삼",
  "weather": {
   "sky": "rain",
   "now_sky": "cloudy",
   "text": "비",
-  "min": 6,
-  "max": 8,
+  "min": 3,
+  "max": 6,
   "pop": 60,
   "tip": "강수확률 60%, 우산을 꼭 챙기세요",
   "hourly": [
    {
     "h": "6시",
-    "t": 6,
-    "sky": "cloudy"
+    "t": 4,
+    "sky": "rain"
    },
    {
     "h": "9시",
-    "t": 6,
+    "t": 4,
     "sky": "rain"
    },
    {
     "h": "12시",
-    "t": 7,
+    "t": 5,
     "sky": "rain"
    },
    {
     "h": "15시",
-    "t": 8,
-    "sky": "cloudy"
+    "t": 6,
+    "sky": "rain"
    },
    {
     "h": "18시",
@@ -38,14 +38,14 @@
    {
     "h": "21시",
     "t": 5,
-    "sky": "rain"
+    "sky": "cloudy"
    }
   ],
   "tomorrow": {
    "min": 3,
-   "max": 7,
-   "pop": 60,
-   "sky": "rain"
+   "max": 9,
+   "pop": 20,
+   "sky": "clear"
   },
   "pm": "좋음",
   "pm25": "좋음",
@@ -253,40 +253,40 @@
   "us": "FRED, Federal Reserve Bank of St. Louis (NASDAQCOM, SP500)"
  },
  "traffic": {
-  "basis": "23:50 기준 · 서울시 도시데이터",
+  "basis": "00:05 기준 · 서울시 도시데이터",
   "status": "원활",
-  "kmh": 25,
+  "kmh": 26,
   "segments": [
    {
     "name": "강남역 부근",
-    "kmh": 27
-   },
-   {
-    "name": "역삼역 부근",
-    "kmh": 27
-   },
-   {
-    "name": "선릉역 부근",
     "kmh": 26
    },
    {
+    "name": "역삼역 부근",
+    "kmh": 25
+   },
+   {
+    "name": "선릉역 부근",
+    "kmh": 29
+   },
+   {
     "name": "삼성역 부근",
-    "kmh": 18
+    "kmh": 21
    }
   ],
   "roads": [
    {
     "name": "강남대로",
-    "kmh": 20
+    "kmh": 23
    },
    {
     "name": "선릉로",
-    "kmh": 27
+    "kmh": 32
    }
   ],
   "congest": "여유",
   "congest_msg": "사람이 몰려있을 가능성이 낮고 붐빔은 거의 느껴지지 않아요",
-  "ts": "2026-12-09 23:54"
+  "ts": "2026-12-10 00:08"
  },
  "kr_hist": {
   "KOSPI": [
