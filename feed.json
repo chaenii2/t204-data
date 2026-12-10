@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-10 16:32",
+ "generated_at": "2026-12-10 16:48",
  "location": "테헤란로 204 · 역삼",
  "weather": {
   "sky": "rain",
-  "now_sky": "rain",
+  "now_sky": "cloudy",
   "text": "비",
   "min": 3,
   "max": 6,
@@ -51,13 +51,13 @@
   "pm25": "좋음",
   "now": {
    "t": 5,
-   "at": "15:00",
-   "pty": "1",
-   "reh": 91,
-   "wsd": 0.9
+   "at": "16:00",
+   "pty": "0",
+   "reh": 89,
+   "wsd": 1.1
   },
-  "now_text": "비",
-  "now_basis": "15:00 관측"
+  "now_text": "흐림",
+  "now_basis": "17:00 초단기예보(16:30 발표)"
  },
  "fx": {
   "basis": "12.10 매매기준율 · 한국수출입은행",
