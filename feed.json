@@ -1,63 +1,63 @@
 {
- "generated_at": "2026-12-12 17:35",
+ "generated_at": "2026-12-13 03:50",
  "location": "테헤란로 204 · 역삼",
  "weather": {
-  "sky": "clear",
-  "now_sky": "partly",
-  "text": "맑음",
-  "min": 0,
-  "max": 6,
+  "sky": "cloudy",
+  "now_sky": "cloudy",
+  "text": "흐림",
+  "min": 2,
+  "max": 9,
   "pop": 30,
   "tip": "활동하기 좋은 날씨예요",
   "hourly": [
    {
     "h": "6시",
-    "t": 0,
-    "sky": "clear"
+    "t": 2,
+    "sky": "cloudy"
    },
    {
     "h": "9시",
-    "t": 1,
-    "sky": "clear"
+    "t": 3,
+    "sky": "cloudy"
    },
    {
     "h": "12시",
-    "t": 4,
-    "sky": "clear"
+    "t": 6,
+    "sky": "cloudy"
    },
    {
     "h": "15시",
-    "t": 6,
-    "sky": "clear"
+    "t": 9,
+    "sky": "cloudy"
    },
    {
     "h": "18시",
-    "t": 4,
+    "t": 7,
     "sky": "cloudy"
    },
    {
     "h": "21시",
-    "t": 2,
-    "sky": "partly"
+    "t": 6,
+    "sky": "cloudy"
    }
   ],
   "tomorrow": {
-   "min": 1,
+   "min": 4,
    "max": 9,
    "pop": 30,
    "sky": "cloudy"
   },
-  "pm": "좋음",
+  "pm": "보통",
   "pm25": "보통",
   "now": {
-   "t": 6,
-   "at": "16:00",
+   "t": 4,
+   "at": "03:00",
    "pty": "0",
-   "reh": 41,
-   "wsd": 1.1
+   "reh": 68,
+   "wsd": 0.9
   },
-  "now_text": "구름많음",
-  "now_basis": "17:00 초단기예보(16:30 발표)"
+  "now_text": "흐림",
+  "now_basis": "04:00 초단기예보(03:30 발표)"
  },
  "fx": {
   "basis": "12.11 매매기준율 · 한국수출입은행",
@@ -232,40 +232,40 @@
   "us": "FRED, Federal Reserve Bank of St. Louis (NASDAQCOM, SP500)"
  },
  "traffic": {
-  "basis": "17:35 기준 · 서울시 도시데이터",
-  "status": "서행",
-  "kmh": 16,
+  "basis": "03:50 기준 · 서울시 도시데이터",
+  "status": "원활",
+  "kmh": 36,
   "segments": [
    {
     "name": "강남역 부근",
-    "kmh": 18
+    "kmh": 32
    },
    {
     "name": "역삼역 부근",
-    "kmh": 19
+    "kmh": 33
    },
    {
     "name": "선릉역 부근",
-    "kmh": 16
+    "kmh": 44
    },
    {
     "name": "삼성역 부근",
-    "kmh": 12
+    "kmh": 23
    }
   ],
   "roads": [
    {
     "name": "강남대로",
-    "kmh": 12
+    "kmh": 27
    },
    {
     "name": "선릉로",
-    "kmh": 22
+    "kmh": 33
    }
   ],
-  "congest": "약간 붐빔",
-  "congest_msg": "사람들이 몰려있을 가능성이 크고 붐빈다고 느낄 수 있어요",
-  "ts": "2026-12-12 17:35"
+  "congest": "여유",
+  "congest_msg": "사람이 몰려있을 가능성이 낮고 붐빔은 거의 느껴지지 않아요",
+  "ts": "2026-12-13 03:50"
  },
  "kr_hist": {
   "KOSPI": [
@@ -450,13 +450,13 @@
   ]
  },
  "kr": {
-  "basis": "12.11 종가 · 한국거래소",
+  "basis": "12.10 종가 · 한국거래소",
   "items": [
    {
     "code": "KOSPI",
-    "v": 5064.32,
-    "d": -286.77,
-    "pct": -5.36,
+    "v": 5351.09,
+    "d": 90.21,
+    "pct": 1.71,
     "hist": [
      5221.17,
      5284.58,
@@ -472,9 +472,9 @@
    },
    {
     "code": "KOSDAQ",
-    "v": 707.88,
-    "d": -25.9,
-    "pct": -3.53,
+    "v": 733.78,
+    "d": 9.15,
+    "pct": 1.26,
     "hist": [
      736.55,
      731.72,
@@ -518,9 +518,7 @@
    }
   ]
  },
- "stale": [
-  "kr"
- ],
+ "stale": [],
  "fx_hist": [
   {
    "d": "11.12",
