@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-16 15:38",
+ "generated_at": "2026-12-16 15:53",
  "location": "테헤란로 204 · 역삼",
  "weather": {
   "sky": "rain",
-  "now_sky": "cloudy",
+  "now_sky": "rain",
   "text": "비",
   "min": 5,
   "max": 7,
@@ -49,8 +49,15 @@
   },
   "pm": "좋음",
   "pm25": "좋음",
-  "now_text": "흐림",
-  "now_basis": "15:00 초단기예보(14:30 발표)"
+  "now": {
+   "t": 6,
+   "at": "15:00",
+   "pty": "1",
+   "reh": 91,
+   "wsd": 0.8
+  },
+  "now_text": "비",
+  "now_basis": "15:00 관측"
  },
  "fx": {
   "basis": "12.16 매매기준율 · 한국수출입은행",
@@ -86,6 +93,13 @@
   ]
  },
  "ipo_list": [
+  {
+   "name": "피지티",
+   "start": "2027-01-26",
+   "end": "2027-01-27",
+   "price": "15,000원",
+   "broker": "대표주관 한국투자증권"
+  },
   {
    "name": "데스틴파워",
    "start": "2026-12-11",
@@ -218,40 +232,40 @@
   "us": "FRED, Federal Reserve Bank of St. Louis (NASDAQCOM, SP500)"
  },
  "traffic": {
-  "basis": "15:35 기준 · 서울시 도시데이터",
-  "status": "서행",
-  "kmh": 15,
+  "basis": "15:50 기준 · 서울시 도시데이터",
+  "status": "정체",
+  "kmh": 12,
   "segments": [
    {
     "name": "강남역 부근",
-    "kmh": 14
+    "kmh": 12
    },
    {
     "name": "역삼역 부근",
-    "kmh": 17
+    "kmh": 14
    },
    {
     "name": "선릉역 부근",
-    "kmh": 17
+    "kmh": 12
    },
    {
     "name": "삼성역 부근",
-    "kmh": 9
+    "kmh": 10
    }
   ],
   "roads": [
    {
     "name": "강남대로",
-    "kmh": 11
+    "kmh": 13
    },
    {
     "name": "선릉로",
-    "kmh": 11
+    "kmh": 15
    }
   ],
   "congest": "약간 붐빔",
   "congest_msg": "사람들이 몰려있을 가능성이 크고 붐빈다고 느낄 수 있어요",
-  "ts": "2026-12-16 15:38"
+  "ts": "2026-12-16 15:53"
  },
  "kr_hist": {
   "KOSPI": [
