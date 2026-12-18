@@ -1,63 +1,54 @@
 {
- "generated_at": "2026-12-18 11:35",
+ "generated_at": "2026-12-18 11:36",
  "location": "테헤란로 204 · 역삼",
  "weather": {
-  "sky": "rain",
+  "sky": "clear",
   "now_sky": "clear",
-  "text": "비",
-  "min": 4,
-  "max": 6,
-  "pop": 60,
-  "tip": "강수확률 60%, 우산을 꼭 챙기세요",
+  "text": "맑음",
+  "min": 0,
+  "max": 4,
+  "pop": 30,
+  "tip": "활동하기 좋은 날씨예요",
   "hourly": [
    {
     "h": "6시",
-    "t": 5,
-    "sky": "rain"
-   },
-   {
-    "h": "9시",
-    "t": 4,
-    "sky": "cloudy"
-   },
-   {
-    "h": "12시",
-    "t": 4,
+    "t": 1,
     "sky": "clear"
    },
    {
+    "h": "9시",
+    "t": 0,
+    "sky": "clear"
+   },
+   {
+    "h": "12시",
+    "t": 2,
+    "sky": "partly"
+   },
+   {
     "h": "15시",
-    "t": 5,
+    "t": 4,
     "sky": "partly"
    },
    {
     "h": "18시",
-    "t": 4,
+    "t": 1,
     "sky": "partly"
    },
    {
     "h": "21시",
-    "t": 3,
-    "sky": "clear"
+    "t": -1,
+    "sky": "cloudy"
    }
   ],
   "tomorrow": {
-   "min": -1,
-   "max": 4,
+   "min": -3,
+   "max": 2,
    "pop": 30,
-   "sky": "clear"
+   "sky": "cloudy"
   },
-  "pm": null,
-  "pm25": null,
-  "now": {
-   "t": 6,
-   "at": "23:00",
-   "pty": "0",
-   "reh": 64,
-   "wsd": 1.6
-  },
-  "now_text": "맑음",
-  "now_basis": "00:00 초단기예보(23:30 발표)"
+  "pm": "보통",
+  "pm25": "보통"
  },
  "fx": {
   "basis": "12.18 매매기준율 · 한국수출입은행",
@@ -258,7 +249,7 @@
   ],
   "congest": "보통",
   "congest_msg": "사람이 몰려있을 수 있지만 크게 붐비지는 않아요",
-  "ts": "2026-12-18 11:35"
+  "ts": "2026-12-18 11:36"
  },
  "kr_hist": {
   "KOSPI": [
@@ -511,9 +502,7 @@
    }
   ]
  },
- "stale": [
-  "weather"
- ],
+ "stale": [],
  "fx_hist": [
   {
    "d": "11.19",
