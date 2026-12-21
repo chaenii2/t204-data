@@ -1,63 +1,63 @@
 {
- "generated_at": "2026-12-21 22:57",
+ "generated_at": "2026-12-22 02:06",
  "location": "테헤란로 204 · 역삼",
  "weather": {
-  "sky": "clear",
+  "sky": "partly",
   "now_sky": "cloudy",
-  "text": "맑음",
-  "min": -4,
-  "max": 3,
-  "pop": 30,
+  "text": "구름많음",
+  "min": 0,
+  "max": 7,
+  "pop": 20,
   "tip": "활동하기 좋은 날씨예요",
   "hourly": [
    {
     "h": "6시",
-    "t": -4,
-    "sky": "clear"
+    "t": 1,
+    "sky": "partly"
    },
    {
     "h": "9시",
-    "t": -2,
+    "t": 1,
     "sky": "partly"
    },
    {
     "h": "12시",
-    "t": 2,
-    "sky": "clear"
+    "t": 5,
+    "sky": "partly"
    },
    {
     "h": "15시",
-    "t": 3,
-    "sky": "clear"
+    "t": 7,
+    "sky": "partly"
    },
    {
     "h": "18시",
-    "t": 2,
+    "t": 4,
     "sky": "partly"
    },
    {
     "h": "21시",
-    "t": 1,
-    "sky": "cloudy"
+    "t": 3,
+    "sky": "partly"
    }
   ],
   "tomorrow": {
-   "min": 0,
-   "max": 7,
-   "pop": 30,
-   "sky": "partly"
+   "min": 3,
+   "max": 9,
+   "pop": 20,
+   "sky": "clear"
   },
   "pm": "보통",
   "pm25": "보통",
   "now": {
    "t": 2,
-   "at": "17:00",
+   "at": "01:00",
    "pty": "0",
-   "reh": 59,
-   "wsd": 0.2
+   "reh": 67,
+   "wsd": 1.0
   },
   "now_text": "흐림",
-  "now_basis": "17:00 초단기예보(16:30 발표)"
+  "now_basis": "02:00 초단기예보(01:30 발표)"
  },
  "fx": {
   "basis": "12.21 매매기준율 · 한국수출입은행",
@@ -113,13 +113,6 @@
    "end": "2027-01-22",
    "price": "5,000원",
    "broker": "대표주관 케이비증권"
-  },
-  {
-   "name": "제논",
-   "start": "2026-12-14",
-   "end": "2026-12-15",
-   "price": "9,700원",
-   "broker": "대표주관 삼성증권"
   },
   {
    "name": "엠디에스코리아",
@@ -225,40 +218,40 @@
   "us": "FRED, Federal Reserve Bank of St. Louis (NASDAQCOM, SP500)"
  },
  "traffic": {
-  "basis": "22:55 기준 · 서울시 도시데이터",
-  "status": "서행",
-  "kmh": 24,
+  "basis": "02:05 기준 · 서울시 도시데이터",
+  "status": "원활",
+  "kmh": 30,
   "segments": [
    {
     "name": "강남역 부근",
-    "kmh": 23
+    "kmh": 27
    },
    {
     "name": "역삼역 부근",
-    "kmh": 29
+    "kmh": 30
    },
    {
     "name": "선릉역 부근",
-    "kmh": 24
+    "kmh": 37
    },
    {
     "name": "삼성역 부근",
-    "kmh": 16
+    "kmh": 15
    }
   ],
   "roads": [
    {
     "name": "강남대로",
-    "kmh": 21
+    "kmh": 22
    },
    {
     "name": "선릉로",
-    "kmh": 26
+    "kmh": 31
    }
   ],
   "congest": "여유",
   "congest_msg": "사람이 몰려있을 가능성이 낮고 붐빔은 거의 느껴지지 않아요",
-  "ts": "2026-12-21 22:57"
+  "ts": "2026-12-22 02:06"
  },
  "kr_hist": {
   "KOSPI": [
@@ -484,21 +477,21 @@
   ]
  },
  "us": {
-  "basis": "12.17 종가 · FRED",
+  "basis": "12.18 종가 · FRED",
   "items": [
    {
     "code": "NASDAQ",
-    "v": 24420.18,
-    "d": 971.68,
-    "pct": 4.14,
-    "date": "2026-12-17"
+    "v": 24888.18,
+    "d": 468.0,
+    "pct": 1.92,
+    "date": "2026-12-18"
    },
    {
     "code": "SPX",
-    "v": 7196.6,
-    "d": 222.52,
-    "pct": 3.19,
-    "date": "2026-12-17"
+    "v": 7301.33,
+    "d": 104.73,
+    "pct": 1.46,
+    "date": "2026-12-18"
    }
   ]
  },
@@ -511,9 +504,7 @@
    }
   ]
  },
- "stale": [
-  "weather"
- ],
+ "stale": [],
  "fx_hist": [
   {
    "d": "11.20",
