@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-22 15:43",
+ "generated_at": "2026-12-22 15:59",
  "location": "테헤란로 204 · 역삼",
  "weather": {
   "sky": "partly",
-  "now_sky": "partly",
+  "now_sky": "clear",
   "text": "구름많음",
   "min": 0,
   "max": 7,
@@ -56,8 +56,8 @@
    "reh": 41,
    "wsd": 1.2
   },
-  "now_text": "구름많음",
-  "now_basis": "15:00 초단기예보(14:30 발표)"
+  "now_text": "맑음",
+  "now_basis": "16:00 초단기예보(15:30 발표)"
  },
  "fx": {
   "basis": "12.22 매매기준율 · 한국수출입은행",
@@ -461,7 +461,9 @@
    }
   ]
  },
- "stale": [],
+ "stale": [
+  "fx"
+ ],
  "fx_hist": [
   {
    "d": "11.23",
