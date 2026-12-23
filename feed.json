@@ -1,63 +1,63 @@
 {
- "generated_at": "2026-12-24 03:00",
+ "generated_at": "2026-12-24 04:21",
  "location": "테헤란로 204 · 역삼",
  "weather": {
   "sky": "partly",
-  "now_sky": "cloudy",
+  "now_sky": "clear",
   "text": "구름많음",
   "min": 2,
-  "max": 9,
+  "max": 6,
   "pop": 30,
   "tip": "활동하기 좋은 날씨예요",
   "hourly": [
    {
     "h": "6시",
     "t": 3,
-    "sky": "partly"
+    "sky": "cloudy"
    },
    {
     "h": "9시",
-    "t": 3,
-    "sky": "partly"
+    "t": 2,
+    "sky": "cloudy"
    },
    {
     "h": "12시",
+    "t": 4,
+    "sky": "partly"
+   },
+   {
+    "h": "15시",
     "t": 6,
     "sky": "clear"
    },
    {
-    "h": "15시",
-    "t": 8,
-    "sky": "partly"
-   },
-   {
     "h": "18시",
-    "t": 6,
+    "t": 4,
     "sky": "partly"
    },
    {
     "h": "21시",
-    "t": 5,
+    "t": 2,
     "sky": "cloudy"
    }
   ],
   "tomorrow": {
-   "min": 1,
-   "max": 6,
+   "min": 0,
+   "max": 3,
    "pop": 30,
-   "sky": "partly"
+   "sky": "clear"
   },
   "pm": "보통",
-  "pm25": "보통",
+  "pm25": "나쁨",
   "now": {
-   "t": 7,
-   "at": "19:00",
+   "t": 4,
+   "at": "03:00",
    "pty": "0",
-   "reh": 67,
-   "wsd": 0.8
+   "reh": 79,
+   "wsd": 0.7
   },
-  "now_text": "흐림",
-  "now_basis": "20:00 초단기예보(19:30 발표)"
+  "now_text": "맑음",
+  "now_basis": "04:00 초단기예보(03:30 발표)"
  },
  "fx": {
   "basis": "12.23 매매기준율 · 한국수출입은행",
@@ -211,40 +211,40 @@
   "us": "FRED, Federal Reserve Bank of St. Louis (NASDAQCOM, SP500)"
  },
  "traffic": {
-  "basis": "03:00 기준 · 서울시 도시데이터",
+  "basis": "04:20 기준 · 서울시 도시데이터",
   "status": "원활",
-  "kmh": 32,
+  "kmh": 30,
   "segments": [
    {
     "name": "강남역 부근",
-    "kmh": 28
+    "kmh": 24
    },
    {
     "name": "역삼역 부근",
-    "kmh": 37
+    "kmh": 30
    },
    {
     "name": "선릉역 부근",
-    "kmh": 33
+    "kmh": 34
    },
    {
     "name": "삼성역 부근",
-    "kmh": 28
+    "kmh": 24
    }
   ],
   "roads": [
    {
     "name": "강남대로",
-    "kmh": 27
+    "kmh": 30
    },
    {
     "name": "선릉로",
-    "kmh": 34
+    "kmh": 38
    }
   ],
   "congest": "여유",
   "congest_msg": "사람이 몰려있을 가능성이 낮고 붐빔은 거의 느껴지지 않아요",
-  "ts": "2026-12-24 03:00"
+  "ts": "2026-12-24 04:21"
  },
  "kr_hist": {
   "KOSPI": [
@@ -497,9 +497,7 @@
    }
   ]
  },
- "stale": [
-  "weather"
- ],
+ "stale": [],
  "fx_hist": [
   {
    "d": "11.24",
